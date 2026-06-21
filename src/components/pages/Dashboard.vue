@@ -1,9 +1,5 @@
 <template>
-    <Navbar></Navbar>
-    <Sidebar></Sidebar>
-    <ControlSidebar></ControlSidebar>
-    <Footer></Footer>
-
+  
   <!-- Navbar -->
   <nav class="main-header navbar navbar-expand navbar-white navbar-light">
     <!-- Left navbar links -->
@@ -324,10 +320,6 @@
     <!-- Default to the left -->
     <strong>Copyright © 2014-2021 <a href="https://adminlte.io">AdminLTE.io</a>.</strong> All rights reserved.
   </footer>
+   
+
 </template>
-<script setup>
-import Navbar from '@/components/includes/Navbar.vue';
-import Sidebar from '@/components/includes/Sidebar.vue';
-import ControlSidebar from '@/components/includes/ControlSidebar.vue';
-import Footer from '@/components/includes/Footer.vue';
-</script>
