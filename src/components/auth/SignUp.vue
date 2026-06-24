@@ -22,7 +22,7 @@
           <input type="email" class="form-control" placeholder="email">
           <div class="input-group-append">
             <div class="input-group-text">
-              <span class="fas fa-lock"></span>
+              <span class="fas fa-envelope"></span>
             </div>
           </div>
         </div>
@@ -30,7 +30,7 @@
           <input type="password" class="form-control" placeholder="password">
           <div class="input-group-append">
             <div class="input-group-text">
-              <span class="fas fa-envelope"></span>
+              <span class="fas fa-lock"></span>
             </div>
           </div>
         </div>
